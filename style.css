@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #dfe9ff, #f7f7ff);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #5a5cff, #787bff);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 950px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: fadeIn .8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+/* IMAGE */
+.course-img {
+    width: 100%;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* LIST */
+ul li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+/* PRICE BOX */
+.price-box {
+    background: linear-gradient(135deg, #eef0ff, #dde1ff);
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: #5a5cff;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4749d8;
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+    .container {
+        padding: 20px;
+        margin: 20px;
+    }
+    .btn {
+        width: 100%;
+        display: block;
+    }
+}
